@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="MahjongSample.Application/MahjongSample.Application.csproj" />
+  <Project Path="MahjongSample.Domain/MahjongSample.Domain.csproj" />
+  <Project Path="MahjongSample.Tests/MahjongSample.Tests.csproj" />
+  <Project Path="MahjongSample/MahjongSample.csproj" />
+</Solution>
